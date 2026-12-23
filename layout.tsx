@@ -1,0 +1,1 @@
+import type { Metadata } from 'next'; import './globals.css'; export const metadata: Metadata={title:'NEWS AI STUDIO',description:'Biến bài báo thành video tin tức bằng AI'}; export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="vi"><body>{children}</body></html>}
